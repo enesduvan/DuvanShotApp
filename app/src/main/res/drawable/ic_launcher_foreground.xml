@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Folder outline frame inspired by uygulamaLogo.jpg -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M31,42 L31,35 C31,32.5 33,30.5 35.5,30.5 L45,30.5 C46.8,30.5 48.2,31.3 49.3,32.6 L51.8,35.4 C52.7,36.4 53.9,37 55.3,37 L72.5,37 C75,37 77,39 77,41.5 L77,50">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="31"
+                android:startY="30"
+                android:endX="77"
+                android:endY="50"
+                android:type="linear">
+                <item
+                    android:color="#6D3DF5"
+                    android:offset="0.0" />
+                <item
+                    android:color="#B794F6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shutter / Aperture Lens Circle -->
+    <path
+        android:pathData="M54,40 A19,19 0 1,1 53.99,40 Z M54,52 A7,7 0 1,0 54.01,52 Z"
+        android:fillType="evenOdd">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="35"
+                android:startY="42"
+                android:endX="73"
+                android:endY="76"
+                android:type="linear">
+                <item
+                    android:color="#6D3DF5"
+                    android:offset="0.0" />
+                <item
+                    android:color="#A78BFA"
+                    android:offset="0.55" />
+                <item
+                    android:color="#D4C2FC"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp Aperture Blade Dividers -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FAF9FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,40 L60,54 M66,44 L59,59 M71,57 L54,65 M64,70 L48,62 M43,71 L49,55 M37,58 L54,51" />
+</vector>

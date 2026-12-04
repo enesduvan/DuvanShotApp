@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">DuvanShot</string>
+    <string name="app_tagline">Smart Screenshot Memory</string>
+
+    <!-- Navigation & Content Descriptions -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_stats">Stats</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_home">Go to home</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_notifications">Assistant suggestions</string>
+    <string name="cd_new_analysis">Analyze screenshot</string>
+    <string name="cd_app_logo">DuvanShot logo</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_screenshot_preview">Screenshot preview</string>
+    <string name="cd_category_icon">%1$s category icon</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_share">Share screenshot</string>
+    <string name="cd_premium">DuvanShot Premium</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_invoices">Bills &amp; Payments</string>
+    <string name="cat_invoices_short">Bills</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_travel">Travel</string>
+    <string name="cat_work">Work &amp; Meetings</string>
+    <string name="cat_work_short">Work</string>
+    <string name="cat_notes">Notes &amp; Info</string>
+    <string name="cat_notes_short">Notes</string>
+    <string name="cat_social">Social Media</string>
+    <string name="cat_reservations">Reservations</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Home Screen -->
+    <string name="home_banner_sub">Last scan: just now</string>
+    <string name="home_priority_title">Smart Suggestions</string>
+    <string name="home_recent_title">Recent Analyses</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_analyze_cta">Analyze</string>
+    <string name="home_pick_sample_title">Choose a Screenshot to Analyze</string>
+    <string name="home_pick_sample_subtitle">Preview the analysis flow with a sample screenshot.</string>
+    <string name="home_quick_categories">Quick Categories</string>
+
+    <!-- Smart Action Labels -->
+    <string name="action_create_reminder">Create Reminder</string>
+    <string name="action_add_calendar">Add to Calendar</string>
+    <string name="action_add_collection">Add to Collection</string>
+    <string name="action_copy_text">Copy Text</string>
+    <string name="action_copy_iban">Copy IBAN</string>
+    <string name="action_save_pdf">Save as PDF</string>
+    <string name="action_translate">Translate</string>
+    <string name="action_share">Share</string>
+    <string name="action_add_contact">Add to Contacts</string>
+    <string name="action_open_map">Open Location</string>
+    <string name="action_review">Review</string>
+
+    <!-- Action Confirmations (UI Prototype Feedback) -->
+    <string name="msg_reminder_preview">Reminder prompt prepared for %1$s (UI preview).</string>
+    <string name="msg_calendar_preview">Calendar event draft ready for %1$s (UI preview).</string>
+    <string name="msg_collection_added">Added to %1$s collection.</string>
+    <string name="msg_copied_clipboard">Copied to clipboard.</string>
+    <string name="msg_pdf_preview">PDF export preview is ready.</string>
+    <string name="msg_share_preview">Share sheet preview triggered.</string>
+    <string name="msg_category_updated">Category changed to %1$s.</string>
+    <string name="msg_contact_preview">Contact draft ready to save (UI preview).</string>
+    <string name="msg_map_preview">Location preview ready to open.</string>
+    <string name="msg_note_saved">Changes saved to preview.</string>
+
+    <!-- Analysis Screen -->
+    <string name="analysis_title">Screenshot Analysis</string>
+    <string name="analysis_subtitle">Extracting key details and smart actions…</string>
+    <string name="analysis_step_1_title">Receiving &amp; inspecting image</string>
+    <string name="analysis_step_1_desc">Checking layout, text density, and clarity</string>
+    <string name="analysis_step_2_title">Extracting text (OCR)</string>
+    <string name="analysis_step_2_desc">Reading dates, amounts, and identifiers</string>
+    <string name="analysis_step_3_title">Identifying category</string>
+    <string name="analysis_step_3_desc">Matching content with smart memory rules</string>
+    <string name="analysis_step_4_title">Preparing suggestions</string>
+    <string name="analysis_step_4_desc">Building user-controlled quick actions</string>
+    <string name="analysis_tip_title">Did you know?</string>
+    <string name="analysis_tip_body">DuvanShot processes screenshots on your device to detect due dates, flight codes, phone numbers, and IBANs.</string>
+    <string name="analysis_cancel">Cancel</string>
+    <string name="analysis_percent">%1$d%%</string>
+
+    <!-- Analysis Result Screen -->
+    <string name="result_status_done">Analysis Complete</string>
+    <string name="result_confidence">%1$d%% Confidence</string>
+    <string name="result_key_details">Recognized Details</string>
+    <string name="result_smart_actions">Smart Suggestions</string>
+    <string name="result_change_category">Change Category</string>
+    <string name="result_extracted_text">Extracted Text</string>
+    <string name="result_privacy_title">Privacy Protection</string>
+    <string name="result_privacy_desc">Processed locally on your device. Actions run only when you choose them.</string>
+    <string name="result_done">Done</string>
+    <string name="result_open_detail">Full Detail</string>
+    <string name="result_choose_category">Select Category</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">Categories</string>
+    <string name="categories_subtitle">Keep your screenshot memory organized.</string>
+    <string name="categories_total_label">Total Screenshots</string>
+    <string name="categories_organized_badge">%1$d%% organized</string>
+    <string name="categories_section_all">All Categories</string>
+    <string name="categories_pending_title">Needs Review</string>
+    <string name="categories_pending_desc">Not yet assigned to a collection or action.</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">Screenshot Detail</string>
+    <string name="detail_info_section">Image Info</string>
+    <string name="detail_captured_at">Captured</string>
+    <string name="detail_resolution">Resolution</string>
+    <string name="detail_file_size">Size</string>
+    <string name="detail_key_info">Extracted Highlights</string>
+    <string name="detail_suggested_actions">Suggested Actions</string>
+    <string name="detail_tab_ocr">OCR Text</string>
+    <string name="detail_tab_summary">Summary</string>
+    <string name="detail_tab_translate">Translate</string>
+    <string name="detail_edit">Edit</string>
+    <string name="detail_save_edit">Save</string>
+    <string name="detail_cancel_edit">Cancel</string>
+    <string name="detail_translate_direction">Turkish → English</string>
+    <string name="detail_delete">Delete</string>
+
+    <!-- Search Screen -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Search text, amount, IBAN, or date…</string>
+    <string name="search_filter_dates">Has Date</string>
+    <string name="search_filter_amounts">Amount / IBAN</string>
+    <string name="search_filter_reminders">With Reminder</string>
+    <string name="search_recent_queries">Popular &amp; Recent Searches</string>
+    <string name="search_empty_title">No matching screenshots</string>
+    <string name="search_empty_desc">Try searching a different keyword, amount, or clear your category filter.</string>
+    <string name="search_reset_filters">Clear Filters</string>
+
+    <!-- Statistics Screen -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_subtitle">Understand how your digital memory works.</string>
+    <string name="stats_total_screenshots">Total Screenshots</string>
+    <string name="stats_analyzed_label">Analyzed</string>
+    <string name="stats_actions_taken">Actions Prepared</string>
+    <string name="stats_activity_title">Capture Activity</string>
+    <string name="stats_period_weekly">Weekly</string>
+    <string name="stats_period_monthly">Monthly</string>
+    <string name="stats_period_all">All</string>
+    <string name="stats_distribution_title">Category Distribution</string>
+    <string name="stats_insight_title">Memory Insight</string>
+    <string name="stats_insight_body">Most of your recent screenshots are bills and travel confirmations with clear dates.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance &amp; Language</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_language_system">System Default</string>
+    <string name="settings_language_tr">Türkçe</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_section_assistant">Smart Assistant</string>
+    <string name="settings_auto_detect">Auto-detect screenshots</string>
+    <string name="settings_auto_detect_desc">Scan newly saved screenshots automatically</string>
+    <string name="settings_smart_notifications">Smart suggestion alerts</string>
+    <string name="settings_smart_notifications_desc">Notify when a due date or ticket is found</string>
+    <string name="settings_section_privacy">Permissions &amp; Privacy</string>
+    <string name="settings_perm_media">Media &amp; Photos Access</string>
+    <string name="settings_perm_notifications">Notification Permission</string>
+    <string name="settings_perm_granted">Granted</string>
+    <string name="settings_perm_optional">Optional</string>
+    <string name="settings_privacy_card_title">On-Device Digital Memory</string>
+    <string name="settings_privacy_card_desc">Screenshots and extracted text stay under your control. Suggested actions never run automatically.</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_premium_row">DuvanShot Pro</string>
+    <string name="settings_premium_row_desc">Explore upcoming smart memory features</string>
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_value">1.0.0 (UI Preview)</string>
+
+    <!-- Premium Screen -->
+    <string name="premium_badge">UPCOMING PLAN</string>
+    <string name="premium_title">DuvanShot Pro</string>
+    <string name="premium_subtitle">Unlock deeper visual memory, batch workflows, and smart exports in future releases.</string>
+    <string name="premium_feat_1_title">Unlimited AI Summaries &amp; Translation</string>
+    <string name="premium_feat_1_desc">Summarize long documents and translate captured screens offline.</string>
+    <string name="premium_feat_2_title">Multi-Page PDF Bundles</string>
+    <string name="premium_feat_2_desc">Combine receipts, invoices, and notes into clean searchable PDFs.</string>
+    <string name="premium_feat_3_title">Smart Collections &amp; Rules</string>
+    <string name="premium_feat_3_desc">Auto-group recurring bills, trips, and shopping wishlists.</string>
+    <string name="premium_feat_4_title">Encrypted Local Backup</string>
+    <string name="premium_feat_4_desc">Export and restore your organized memory safely anytime.</string>
+    <string name="premium_plan_monthly">Monthly</string>
+    <string name="premium_plan_yearly">Yearly • Save 35%</string>
+    <string name="premium_price_monthly">$2.99 / mo</string>
+    <string name="premium_price_yearly">$22.99 / yr</string>
+    <string name="premium_cta_soon">Coming Soon</string>
+    <string name="premium_footnote">Design preview only — subscriptions are not active in this phase.</string>
+
+    <!-- Sample Data Field Labels -->
+    <string name="field_amount">Amount</string>
+    <string name="field_due_date">Due Date</string>
+    <string name="field_vendor">Issuer</string>
+    <string name="field_invoice_no">Invoice No</string>
+    <string name="field_route">Route</string>
+    <string name="field_departure">Departure</string>
+    <string name="field_pnr">PNR</string>
+    <string name="field_gate_seat">Gate / Seat</string>
+    <string name="field_clinic">Department</string>
+    <string name="field_doctor">Physician</string>
+    <string name="field_appointment">Appointment</string>
+    <string name="field_prescription">Prescription</string>
+    <string name="field_product">Product</string>
+    <string name="field_price">Price</string>
+    <string name="field_shipping">Shipping</string>
+    <string name="field_iban">IBAN</string>
+    <string name="field_meeting_time">Meeting</string>
+    <string name="field_person">Contact</string>
+    <string name="field_destination">Destination</string>
+    <string name="field_eta">ETA</string>
+</resources>

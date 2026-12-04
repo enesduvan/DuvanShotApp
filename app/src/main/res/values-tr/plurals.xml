@@ -1,0 +1,21 @@
+<resources>
+    <plurals name="suggestion_count">
+        <item quantity="one">%1$d yeni önerin var</item>
+        <item quantity="other">%1$d yeni önerin var</item>
+    </plurals>
+
+    <plurals name="screenshot_count">
+        <item quantity="one">%1$d ekran görüntüsü</item>
+        <item quantity="other">%1$d ekran görüntüsü</item>
+    </plurals>
+
+    <plurals name="pending_review_count">
+        <item quantity="one">%1$d ekran görüntüsü incelenmeyi bekliyor</item>
+        <item quantity="other">%1$d ekran görüntüsü incelenmeyi bekliyor</item>
+    </plurals>
+
+    <plurals name="search_results_count">
+        <item quantity="one">%1$d sonuç bulundu</item>
+        <item quantity="other">%1$d sonuç bulundu</item>
+    </plurals>
+</resources>

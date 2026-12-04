@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">DuvanShot</string>
+    <string name="app_tagline">Akıllı Ekran Görüntüsü Hafızası</string>
+
+    <!-- Navigation & Content Descriptions -->
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_categories">Kategoriler</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_stats">İstatistikler</string>
+    <string name="cd_back">Geri dön</string>
+    <string name="cd_home">Ana sayfaya git</string>
+    <string name="cd_settings">Ayarları aç</string>
+    <string name="cd_notifications">Asistan önerileri</string>
+    <string name="cd_new_analysis">Ekran görüntüsü analiz et</string>
+    <string name="cd_app_logo">DuvanShot logosu</string>
+    <string name="cd_clear_search">Aramayı temizle</string>
+    <string name="cd_screenshot_preview">Ekran görüntüsü önizlemesi</string>
+    <string name="cd_category_icon">%1$s kategori ikonu</string>
+    <string name="cd_more_options">Diğer seçenekler</string>
+    <string name="cd_share">Ekran görüntüsünü paylaş</string>
+    <string name="cd_premium">DuvanShot Premium</string>
+    <string name="cd_close">Kapat</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tümü</string>
+    <string name="cat_invoices">Faturalar ve Ödemeler</string>
+    <string name="cat_invoices_short">Faturalar</string>
+    <string name="cat_shopping">Alışveriş</string>
+    <string name="cat_travel">Seyahat</string>
+    <string name="cat_work">İş ve Toplantılar</string>
+    <string name="cat_work_short">İş</string>
+    <string name="cat_notes">Notlar ve Bilgiler</string>
+    <string name="cat_notes_short">Notlar</string>
+    <string name="cat_social">Sosyal Medya</string>
+    <string name="cat_reservations">Rezervasyonlar</string>
+    <string name="cat_education">Eğitim</string>
+    <string name="cat_other">Diğer</string>
+
+    <!-- Home Screen -->
+    <string name="home_banner_sub">Son tarama: az önce tamamlandı</string>
+    <string name="home_priority_title">Akıllı Öneriler</string>
+    <string name="home_recent_title">Son Analizler</string>
+    <string name="home_see_all">Tümünü Gör</string>
+    <string name="home_analyze_cta">Analiz Et</string>
+    <string name="home_pick_sample_title">Analiz Edilecek Görseli Seç</string>
+    <string name="home_pick_sample_subtitle">Örnek bir ekran görüntüsü ile analiz akışını inceleyin.</string>
+    <string name="home_quick_categories">Hızlı Kategoriler</string>
+
+    <!-- Smart Action Labels -->
+    <string name="action_create_reminder">Hatırlatıcı Oluştur</string>
+    <string name="action_add_calendar">Takvime Ekle</string>
+    <string name="action_add_collection">Koleksiyona Ekle</string>
+    <string name="action_copy_text">Metni Kopyala</string>
+    <string name="action_copy_iban">IBAN Kopyala</string>
+    <string name="action_save_pdf">PDF Olarak Kaydet</string>
+    <string name="action_translate">Çevir</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_add_contact">Kişilere Ekle</string>
+    <string name="action_open_map">Konumu Aç</string>
+    <string name="action_review">İncele</string>
+
+    <!-- Action Confirmations (UI Prototype Feedback) -->
+    <string name="msg_reminder_preview">%1$s için hatırlatıcı taslağı hazırlandı (UI önizleme).</string>
+    <string name="msg_calendar_preview">%1$s için takvim etkinliği taslağı hazır (UI önizleme).</string>
+    <string name="msg_collection_added">%1$s koleksiyonuna eklendi.</string>
+    <string name="msg_copied_clipboard">Panoya kopyalandı.</string>
+    <string name="msg_pdf_preview">PDF dışa aktarma önizlemesi hazır.</string>
+    <string name="msg_share_preview">Paylaşım menüsü önizlemesi tetiklendi.</string>
+    <string name="msg_category_updated">Kategori %1$s olarak güncellendi.</string>
+    <string name="msg_contact_preview">Kişi kaydı taslağı hazır (UI önizleme).</string>
+    <string name="msg_map_preview">Konum önizlemesi açılmaya hazır.</string>
+    <string name="msg_note_saved">Değişiklikler önizlemeye kaydedildi.</string>
+
+    <!-- Analysis Screen -->
+    <string name="analysis_title">Ekran Görüntüsü Analizi</string>
+    <string name="analysis_subtitle">Önemli bilgiler ve akıllı öneriler çıkarılıyor…</string>
+    <string name="analysis_step_1_title">Görüntü alınıyor ve inceleniyor</string>
+    <string name="analysis_step_1_desc">Düzen, metin yoğunluğu ve netlik kontrol ediliyor</string>
+    <string name="analysis_step_2_title">Metinler çıkarılıyor (OCR)</string>
+    <string name="analysis_step_2_desc">Tarih, tutar ve önemli bilgiler okunuyor</string>
+    <string name="analysis_step_3_title">İçerik ve kategori belirleniyor</string>
+    <string name="analysis_step_3_desc">İçerik akıllı hafıza kurallarıyla eşleştiriliyor</string>
+    <string name="analysis_step_4_title">Öneriler hazırlanıyor</string>
+    <string name="analysis_step_4_desc">Kullanıcı kontrolünde hızlı işlemler oluşturuluyor</string>
+    <string name="analysis_tip_title">Biliyor muydunuz?</string>
+    <string name="analysis_tip_body">DuvanShot, son ödeme tarihlerini, uçuş kodlarını, telefon numaralarını ve IBAN bilgilerini cihazınızda güvenle tespit eder.</string>
+    <string name="analysis_cancel">İptal Et</string>
+    <string name="analysis_percent">%%%1$d</string>
+
+    <!-- Analysis Result Screen -->
+    <string name="result_status_done">Analiz Tamamlandı</string>
+    <string name="result_confidence">%%%1$d Doğruluk</string>
+    <string name="result_key_details">Tanınan Bilgiler</string>
+    <string name="result_smart_actions">Akıllı Öneriler</string>
+    <string name="result_change_category">Kategori Değiştir</string>
+    <string name="result_extracted_text">Çıkarılan Metin</string>
+    <string name="result_privacy_title">Güvenlik Bilgisi</string>
+    <string name="result_privacy_desc">Bu ekran görüntüsü cihazınızda işlendi. İşlemler yalnızca sizin onayınızla başlar.</string>
+    <string name="result_done">Tamam</string>
+    <string name="result_open_detail">Tüm Detay</string>
+    <string name="result_choose_category">Kategori Seç</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">Kategoriler</string>
+    <string name="categories_subtitle">Ekran görüntülerini düzenli tut.</string>
+    <string name="categories_total_label">Tüm Ekran Görüntüleri</string>
+    <string name="categories_organized_badge">%%%1$d düzenli</string>
+    <string name="categories_section_all">Tüm Kategoriler</string>
+    <string name="categories_pending_title">İncelenmeyi Bekleyenler</string>
+    <string name="categories_pending_desc">Henüz bir koleksiyon veya işleme bağlanmadı.</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">Görüntü Detayı</string>
+    <string name="detail_info_section">Görsel Bilgileri</string>
+    <string name="detail_captured_at">Tarih</string>
+    <string name="detail_resolution">Çözünürlük</string>
+    <string name="detail_file_size">Boyut</string>
+    <string name="detail_key_info">Önemli Bilgiler</string>
+    <string name="detail_suggested_actions">Önerilen İşlemler</string>
+    <string name="detail_tab_ocr">OCR Metni</string>
+    <string name="detail_tab_summary">Özet</string>
+    <string name="detail_tab_translate">Çeviri</string>
+    <string name="detail_edit">Düzenle</string>
+    <string name="detail_save_edit">Kaydet</string>
+    <string name="detail_cancel_edit">Vazgeç</string>
+    <string name="detail_translate_direction">Türkçe → İngilizce</string>
+    <string name="detail_delete">Sil</string>
+
+    <!-- Search Screen -->
+    <string name="search_title">Ara</string>
+    <string name="search_placeholder">Metin, tutar, IBAN veya tarih ara…</string>
+    <string name="search_filter_dates">Tarih İçeren</string>
+    <string name="search_filter_amounts">Tutar / IBAN</string>
+    <string name="search_filter_reminders">Hatırlatıcılı</string>
+    <string name="search_recent_queries">Hızlı ve Son Aramalar</string>
+    <string name="search_empty_title">Eşleşen sonuç bulunamadı</string>
+    <string name="search_empty_desc">Farklı bir kelime veya tutar deneyin ya da kategori filtresini temizleyin.</string>
+    <string name="search_reset_filters">Filtreleri Temizle</string>
+
+    <!-- Statistics Screen -->
+    <string name="stats_title">İstatistikler</string>
+    <string name="stats_subtitle">Dijital hafızanın nasıl çalıştığını gör.</string>
+    <string name="stats_total_screenshots">Toplam Ekran Görüntüsü</string>
+    <string name="stats_analyzed_label">Analiz Edilen</string>
+    <string name="stats_actions_taken">Hazırlanan İşlem</string>
+    <string name="stats_activity_title">Haftalık ve Aylık Aktivite</string>
+    <string name="stats_period_weekly">Haftalık</string>
+    <string name="stats_period_monthly">Aylık</string>
+    <string name="stats_period_all">Tümü</string>
+    <string name="stats_distribution_title">Kategori Dağılımı</string>
+    <string name="stats_insight_title">Hafıza Özeti</string>
+    <string name="stats_insight_body">Son ekran görüntülerinin çoğu net tarih içeren faturalar ve seyahat belgelerinden oluşuyor.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_appearance">Görünüm ve Dil</string>
+    <string name="settings_theme_label">Tema Tercihi</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_language_label">Dil Tercihi</string>
+    <string name="settings_language_system">Sistem Dili</string>
+    <string name="settings_language_tr">Türkçe</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_section_assistant">Akıllı Asistan</string>
+    <string name="settings_auto_detect">Ekran görüntülerini otomatik algıla</string>
+    <string name="settings_auto_detect_desc">Yeni kaydedilen görüntüleri otomatik tara</string>
+    <string name="settings_smart_notifications">Akıllı öneri bildirimleri</string>
+    <string name="settings_smart_notifications_desc">Fatura veya bilet algılandığında bildir</string>
+    <string name="settings_section_privacy">İzinler ve Gizlilik</string>
+    <string name="settings_perm_media">Medya ve Galeri İzni</string>
+    <string name="settings_perm_notifications">Bildirim İzni</string>
+    <string name="settings_perm_granted">Verildi</string>
+    <string name="settings_perm_optional">İsteğe Bağlı</string>
+    <string name="settings_privacy_card_title">Cihaz İçi Dijital Hafıza</string>
+    <string name="settings_privacy_card_desc">Ekran görüntüleri ve çıkarılan metinler kontrolünüzde kalır. Önerilen işlemler otomatik uygulanmaz.</string>
+    <string name="settings_section_general">Genel</string>
+    <string name="settings_premium_row">DuvanShot Pro</string>
+    <string name="settings_premium_row_desc">Gelecek akıllı hafıza özelliklerini keşfet</string>
+    <string name="settings_version_label">Sürüm</string>
+    <string name="settings_version_value">1.0.0 (UI Önizleme)</string>
+
+    <!-- Premium Screen -->
+    <string name="premium_badge">PLANLANAN ÖZELLİK</string>
+    <string name="premium_title">DuvanShot Pro</string>
+    <string name="premium_subtitle">Gelecek sürümlerde daha derin görsel hafıza, toplu işlemler ve akıllı dışa aktarma özellikleri.</string>
+    <string name="premium_feat_1_title">Sınırsız Özetleme ve Çeviri</string>
+    <string name="premium_feat_1_desc">Uzun belgeleri özetle ve görüntü metinlerini çevrimdışı çevir.</string>
+    <string name="premium_feat_2_title">Çok Sayfalı PDF Paketleri</string>
+    <string name="premium_feat_2_desc">Fatura, fiş ve notları aranabilir tek bir PDF dosyasında birleştir.</string>
+    <string name="premium_feat_3_title">Akıllı Koleksiyon Kuralları</string>
+    <string name="premium_feat_3_desc">Düzenli faturaları, seyahatleri ve alışveriş listelerini otomatik grupla.</string>
+    <string name="premium_feat_4_title">Şifreli Yerel Yedekleme</string>
+    <string name="premium_feat_4_desc">Düzenlenmiş hafızanı istediğin zaman güvenle dışa aktar ve geri yükle.</string>
+    <string name="premium_plan_monthly">Aylık</string>
+    <string name="premium_plan_yearly">Yıllık • %35 Avantajlı</string>
+    <string name="premium_price_monthly">₺79,90 / ay</string>
+    <string name="premium_price_yearly">₺629,90 / yıl</string>
+    <string name="premium_cta_soon">Çok Yakında</string>
+    <string name="premium_footnote">Yalnızca tasarım önizlemesidir — bu aşamada ödeme veya abonelik aktif değildir.</string>
+
+    <!-- Sample Data Field Labels -->
+    <string name="field_amount">Tutar</string>
+    <string name="field_due_date">Son Ödeme</string>
+    <string name="field_vendor">Kurum</string>
+    <string name="field_invoice_no">Fatura No</string>
+    <string name="field_route">Rota</string>
+    <string name="field_departure">Kalkış</string>
+    <string name="field_pnr">PNR</string>
+    <string name="field_gate_seat">Kapı / Koltuk</string>
+    <string name="field_clinic">Poliklinik</string>
+    <string name="field_doctor">Hekim</string>
+    <string name="field_appointment">Randevu</string>
+    <string name="field_prescription">Reçete No</string>
+    <string name="field_product">Ürün</string>
+    <string name="field_price">Fiyat</string>
+    <string name="field_shipping">Kargo</string>
+    <string name="field_iban">IBAN</string>
+    <string name="field_meeting_time">Toplantı</string>
+    <string name="field_person">Kişi</string>
+    <string name="field_destination">Hedef</string>
+    <string name="field_eta">Varış</string>
+</resources>

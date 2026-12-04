@@ -1,0 +1,21 @@
+<resources>
+    <plurals name="suggestion_count">
+        <item quantity="one">%1$d new suggestion ready</item>
+        <item quantity="other">%1$d new suggestions ready</item>
+    </plurals>
+
+    <plurals name="screenshot_count">
+        <item quantity="one">%1$d screenshot</item>
+        <item quantity="other">%1$d screenshots</item>
+    </plurals>
+
+    <plurals name="pending_review_count">
+        <item quantity="one">%1$d screenshot waiting for review</item>
+        <item quantity="other">%1$d screenshots waiting for review</item>
+    </plurals>
+
+    <plurals name="search_results_count">
+        <item quantity="one">%1$d result found</item>
+        <item quantity="other">%1$d results found</item>
+    </plurals>
+</resources>
