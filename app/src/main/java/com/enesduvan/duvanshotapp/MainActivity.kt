@@ -2,10 +2,14 @@ package com.enesduvan.duvanshotapp
 
 import android.content.Context
 import android.content.res.Configuration
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -20,6 +24,7 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -35,6 +40,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -47,6 +53,7 @@ import com.enesduvan.duvanshotapp.screens.AnalysisScreen
 import com.enesduvan.duvanshotapp.screens.CategoryScreen
 import com.enesduvan.duvanshotapp.screens.DetailScreen
 import com.enesduvan.duvanshotapp.screens.HomeScreen
+import com.enesduvan.duvanshotapp.screens.MainActivityViewModel
 import com.enesduvan.duvanshotapp.screens.PremiumScreen
 import com.enesduvan.duvanshotapp.screens.SearchScreen
 import com.enesduvan.duvanshotapp.screens.SettingsScreen
@@ -209,6 +216,15 @@ private fun DuvanShotMainContent(
     val showBottomBar = currentMainTabRoute != null
     val showAnalyzeFab = currentRoute == AppRoutes.HOME || currentRoute == AppRoutes.CATEGORIES
 
+    val galleryViewModel: MainActivityViewModel = viewModel()
+    val selectedGalleryUri by galleryViewModel.selectedImageUri.collectAsState()
+
+    val galleryPickerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickVisualMedia()
+    ) { uri: Uri? ->
+        galleryViewModel.onImageSelected(uri)
+    }
+
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         containerColor = MaterialTheme.colorScheme.background,
@@ -238,7 +254,11 @@ private fun DuvanShotMainContent(
         floatingActionButton = {
             if (showAnalyzeFab) {
                 FloatingActionButton(
-                    onClick = { showSamplePicker = true },
+                    onClick = {
+                        /*showSamplePicker = true //örnek data */
+                        galleryPickerLauncher.launch(
+                            PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                        )},
                     shape = CircleShape,
                     containerColor = MaterialTheme.colorScheme.primary,
                     contentColor = MaterialTheme.colorScheme.onPrimary
@@ -436,8 +456,11 @@ private fun DuvanShotMainContent(
             }
         }
     }
-
+    /*
     if (showSamplePicker) {
+        galleryPickerLauncher.launch(
+            PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+        )
         SampleAnalysisPickerSheet(
             samples = screenshots,
             onPickSample = { sample ->
@@ -445,7 +468,7 @@ private fun DuvanShotMainContent(
             },
             onDismiss = { showSamplePicker = false }
         )
-    }
+    }*/
 }
 
 private fun createLocalizedContext(base: Context, language: AppLanguage): Context {
