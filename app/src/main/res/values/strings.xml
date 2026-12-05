@@ -220,4 +220,8 @@
     <string name="field_person">Contact</string>
     <string name="field_destination">Destination</string>
     <string name="field_eta">ETA</string>
+
+
+    <!-- Toast notifications -->
+    <string name="image_error_toast">Error: Could not read the image</string>
 </resources>

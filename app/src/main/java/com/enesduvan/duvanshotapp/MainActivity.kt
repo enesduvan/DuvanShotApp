@@ -53,14 +53,13 @@ import com.enesduvan.duvanshotapp.screens.AnalysisScreen
 import com.enesduvan.duvanshotapp.screens.CategoryScreen
 import com.enesduvan.duvanshotapp.screens.DetailScreen
 import com.enesduvan.duvanshotapp.screens.HomeScreen
-import com.enesduvan.duvanshotapp.screens.MainActivityViewModel
+import com.enesduvan.duvanshotapp.viewmodel.MainActivityViewModel
 import com.enesduvan.duvanshotapp.screens.PremiumScreen
 import com.enesduvan.duvanshotapp.screens.SearchScreen
 import com.enesduvan.duvanshotapp.screens.SettingsScreen
 import com.enesduvan.duvanshotapp.screens.StatisticsScreen
 import com.enesduvan.duvanshotapp.ui.components.DuvanShotBottomBar
 import com.enesduvan.duvanshotapp.ui.components.MainNavTab
-import com.enesduvan.duvanshotapp.ui.components.SampleAnalysisPickerSheet
 import com.enesduvan.duvanshotapp.ui.model.AppLanguage
 import com.enesduvan.duvanshotapp.ui.model.SampleUiData
 import com.enesduvan.duvanshotapp.ui.model.ScreenshotCategory
@@ -218,11 +217,10 @@ private fun DuvanShotMainContent(
 
     val galleryViewModel: MainActivityViewModel = viewModel()
     val selectedGalleryUri by galleryViewModel.selectedImageUri.collectAsState()
-
     val galleryPickerLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.PickVisualMedia()
     ) { uri: Uri? ->
-        galleryViewModel.onImageSelected(uri)
+        galleryViewModel.onImageSelected(context,uri)
     }
 
     Scaffold(

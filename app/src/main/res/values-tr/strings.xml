@@ -220,4 +220,8 @@
     <string name="field_person">Kişi</string>
     <string name="field_destination">Hedef</string>
     <string name="field_eta">Varış</string>
+
+    <!-- Toast notifications -->
+
+    <string name="image_error_toast">Hata: Resim okunamadı</string>
 </resources>
